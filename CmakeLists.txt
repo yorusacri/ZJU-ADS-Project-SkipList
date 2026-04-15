@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 3.10)
+project(SkipListBenchmark)
+
+# 设置 C++ 标准
+set(CMAKE_CXX_STANDARD 17)
+
+set(CMAKE_CXX_FLAGS_RELEASE "-O3") 
+
+include_directories(src)
+
+# 生成名为 benchmark 的可执行文件
+add_executable(benchmark src/main.cpp)
